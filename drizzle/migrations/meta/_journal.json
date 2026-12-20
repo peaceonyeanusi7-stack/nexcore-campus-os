@@ -8,6 +8,13 @@
       "when": 1794648114984,
       "tag": "0000_account_profile_and_photo_access",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797802405654,
+      "tag": "0001_scope_attendance_institutions_assignment_files",
+      "breakpoints": true
     }
   ]
 }
